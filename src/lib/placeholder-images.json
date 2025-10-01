@@ -1,0 +1,58 @@
+{
+  "placeholderImages": [
+    {
+      "id": "agrivoice-hero",
+      "description": "A beautiful farm landscape at sunrise.",
+      "imageUrl": "https://images.unsplash.com/photo-1499529112087-3cb3b73cec95?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmYXJtJTIwc3VucmlzZXxlbnwwfHx8fDE3NTg3MzEwODR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farm sunrise"
+    },
+    {
+      "id": "pest-example",
+      "description": "A Colorado Potato Beetle on a damaged potato leaf.",
+      "imageUrl": "https://storage.googleapis.com/stabl-media-pro-gcs-1/10156972/4f810156-dc07-425f-a72e-bb0a38215904.png",
+      "imageHint": "potato beetle"
+    },
+    {
+      "id": "crop-wheat",
+      "description": "A golden field of wheat.",
+      "imageUrl": "https://images.unsplash.com/photo-1595024600400-2a49b9fce270?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3aGVhdCUyMGZpZWxkfGVufDB8fHx8MTc1ODYwMDI0N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wheat field"
+    },
+    {
+      "id": "crop-corn",
+      "description": "A lush field of corn.",
+      "imageUrl": "https://images.unsplash.com/photo-1504788576473-fa4b594356a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29ybiUyMGZpZWxkfGVufDB8fHx8MTc1ODYwMDI0Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "corn field"
+    },
+    {
+      "id": "crop-rice",
+      "description": "A vibrant green rice paddy.",
+      "imageUrl": "https://images.unsplash.com/photo-1658898359527-f799c7784c8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxyaWNlJTIwcGFkZHl8ZW58MHx8fHwxNzU4NjA0MDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rice paddy"
+    },
+    {
+      "id": "user-avatar",
+      "description": "A portrait of a farmer.",
+      "imageUrl": "https://images.unsplash.com/photo-1531259683007-016a7b628fc3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxiYXRtYW58ZW58MHx8fHwxNzU4OTEwMDE2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "farm-dashboard",
+      "description": "A farmer using a tablet in a field.",
+      "imageUrl": "https://images.unsplash.com/photo-1629805484635-212686eff46f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYXJtZXIlMjB0YWJsZXR8ZW58MHx8fHwxNzU4NjQwNTQ5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farmer tablet"
+    },
+    {
+      "id": "fertilizer-planning",
+      "description": "Close up of fertilizer pellets in hand.",
+      "imageUrl": "https://images.unsplash.com/photo-1676139575883-035fab4b8006?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmVydGlsaXplciUyMGhhbmRzfGVufDB8fHx8MTc1ODczMDExOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fertilizer hands"
+    },
+    {
+      "id": "sustainability-dashboard",
+      "description": "Hands holding a young plant, symbolizing growth and sustainability.",
+      "imageUrl": "https://images.unsplash.com/photo-1492496913980-501348b61469?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdXN0YWluYWJsZSUyMGFncmljdWx0dXJlfGVufDB8fHx8MTc1OTU4MDI4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sustainability agriculture"
+    }
+  ]
+}
